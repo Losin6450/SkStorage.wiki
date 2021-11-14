@@ -1,3 +1,4 @@
 Expressions:
 
-```[SkStorage] [config] value %string% of %string%```
+```js
+[SkStorage] [config] value %string% of %string%```
