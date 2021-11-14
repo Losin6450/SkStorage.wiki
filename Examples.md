@@ -12,3 +12,15 @@ command /save <string> <string>:
         set value arg-1 of "config" to arg-2
         save "config" 
 ```
+# Toml
+``vb
+on load:
+   unload "deaths"
+   load "plugins/files/deaths.toml" as "deaths"
+
+on death:
+   set {_deaths} to value "%uuid of player%" of "deaths"
+   add 1 to {_deaths}
+   set value "%uuid of player%" of "deaths" to {_deaths}
+   save "deaths"
+```
