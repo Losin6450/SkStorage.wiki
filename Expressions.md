@@ -1,3 +1,3 @@
 Expressions:
 
-`[SkStorage] [config] value %string% of %string%`
+```[SkStorage] [config] value %string% of %string%```
