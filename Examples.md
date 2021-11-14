@@ -13,7 +13,7 @@ command /save <string> <string>:
         save "config" 
 ```
 # Toml
-``vb
+```vb
 on load:
    unload "deaths"
    load "plugins/files/deaths.toml" as "deaths"
