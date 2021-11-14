@@ -1,1 +1,4 @@
-Effects
+# EffDelete
+# EffLoad
+# EffSave
+# EffUnLoad
