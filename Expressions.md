@@ -3,6 +3,4 @@ ExprConfValue
 [SkStorage] [config] value %string% of %string%
 ```
 
-MODES:
-
-SET, DELETE, GET
+Modes: SET, DELETE, GET
